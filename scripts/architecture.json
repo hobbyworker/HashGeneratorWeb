@@ -1,0 +1,7 @@
+{
+  "packages": {
+    "data": ["hash-wasm"],
+    "ui": ["svelte"],
+    "app": ["svelte"]
+  }
+}

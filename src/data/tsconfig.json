@@ -1,0 +1,16 @@
+// The data layer: the ports' implementations in the browser — the hashing library, files, storage. It knows the domain.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/data",
+    "tsBuildInfoFile": "../../build/tsc/data.tsbuildinfo",
+    "paths": { "$domain": ["../domain/index.ts"] }
+  },
+  "include": ["**/*.ts"],
+  "references": [{ "path": "../domain" }]
+}

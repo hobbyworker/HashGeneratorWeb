@@ -1,0 +1,14 @@
+// The domain: rules, entities, use cases and ports. ES2023 only — no DOM, no package, no other layer.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/domain",
+    "tsBuildInfoFile": "../../build/tsc/domain.tsbuildinfo"
+  },
+  "include": ["**/*.ts"]
+}
