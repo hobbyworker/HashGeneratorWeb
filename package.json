@@ -1,6 +1,6 @@
 {
   "name": "hash-generator-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Computes the hashes of a text or a file with many algorithms at once, in the browser",
   "license": "MIT",
   "private": true,

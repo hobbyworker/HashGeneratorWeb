@@ -1,4 +1,5 @@
 // The data layer: the ports' implementations in the browser — the hashing library, files, storage. It knows the domain.
+// The worker's entry is a project of its own (tsconfig.worker.json).
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
@@ -12,5 +13,6 @@
     "paths": { "$domain": ["../domain/index.ts"] }
   },
   "include": ["**/*.ts"],
+  "exclude": ["worker.ts"],
   "references": [{ "path": "../domain" }]
 }
